@@ -1,0 +1,7 @@
+uv init
+
+uv sync (for clone)
+
+# Create virtual environment
+uv venv
+.venv\Scripts\activate
